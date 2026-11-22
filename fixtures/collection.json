@@ -1,0 +1,31 @@
+{
+  "SchemaVersion": 1,
+  "Name": "UIF Mobile QA Collection",
+  "Publisher": "UIF authored test fixture",
+  "SourceUrl": "https://example.com/uif-mobile-qa",
+  "Revision": "qa-1",
+  "Entries": [
+    {
+      "Id": "authored-only",
+      "Revision": "qa-1",
+      "Name": "Authored UI preview only",
+      "Author": "UIF QA",
+      "SourceUrl": "https://example.com/uif-mobile-qa/patch",
+      "Terms": "Authored test data only.",
+      "Limitations": "Not a game patch or console boot test. Preview only; do not enable or build.",
+      "ReportedEvidence": "UI input and preview fixture, no hardware verification.",
+      "Patch": {
+        "SchemaVersion": 1,
+        "Name": "Authored UI preview only",
+        "SourceSha256": "91A2AFCB4C85D7A850B5CB2DAF70D472B7A11BE201205CDB228C611C4AFDBC1A",
+        "Patches": [
+          {
+            "Address": "80004000",
+            "Expected": "4E800020",
+            "Replacement": "60000000"
+          }
+        ]
+      }
+    }
+  ]
+}

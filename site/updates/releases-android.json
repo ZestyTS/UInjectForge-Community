@@ -1,5 +1,63 @@
 [
   {
+    "version": "1.1.3",
+    "date": "2026-11-22",
+    "sections": [
+      {
+        "title": "New Features",
+        "items": [
+          "Create or replace a Virtual Console manual from a PDF.",
+          "Check, compress and export Wii U WUD/WUX disc backups through the mobile file picker.",
+          "Export a selected Nintendont app folder as a portable SD-card ZIP, or export a selected UIF Bridge maintenance package for later use on your Wii U.",
+          "Download a Wii patch collection from an HTTPS URL, check its expected SHA-256, find entries for the exact executable revision and preview their changes. Downloading a collection does not enable or apply its patches.",
+          "Refresh the legacy compatibility list alongside UIF Community reports, with separate source labels and retained offline data."
+        ]
+      },
+      {
+        "title": "Improvements",
+        "items": [
+          "PDF pages keep their proportions, page rotation and crop boundaries when fitted into a manual; full-page stretch remains available.",
+          "Portable exports stage and validate their selected files before opening the native save dialog, preserving your original inputs.",
+          "Improved mobile file handling for selected artwork, configuration, startup-sound and manual inputs, including portable-project relinking.",
+          "Artwork selection preserves separately chosen configuration and startup-sound files."
+        ]
+      },
+      {
+        "title": "Bug Fixes",
+        "items": [
+          "Corrected cheat-code placement and automatic hook selection for supported Wii executable patches."
+        ]
+      }
+    ]
+  },
+  {
+    "version": "1.1.2",
+    "date": "2026-11-20",
+    "sections": [
+      {
+        "title": "New Features",
+        "items": [
+          "Save and reopen Build Projects, relink matching local inputs, and review a setup before queueing it again.",
+          "Browse UIF Community compatibility reports with an explicit refresh and a retained local publication.",
+          "Import local Wii patch collections, find revision-matched entries, and preview executable changes before enabling them."
+        ]
+      },
+      {
+        "title": "Improvements",
+        "items": [
+          "Project files contain setup references and content fingerprints; game files, keys and local paths stay on your device.",
+          "Native file selection and saved-project export check the imported or saved data before reporting success."
+        ]
+      },
+      {
+        "title": "Bug Fixes",
+        "items": [
+          "Build Project actions show their current result and cancellation outcome instead of an earlier activity message."
+        ]
+      }
+    ]
+  },
+  {
     "version": "1.1.1",
     "date": "2026-11-20",
     "sections": [
